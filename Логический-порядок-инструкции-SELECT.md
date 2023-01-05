@@ -8,6 +8,7 @@
 7. `HAVING`
 8. `ORDER BY`
 9. `LIMIT OFFSET`
+
 Последовательность при выполнении
 1. `FROM`
 2. `ON`
