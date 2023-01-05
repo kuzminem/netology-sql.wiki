@@ -3,3 +3,4 @@
 3. [BASE vs ACID](https://github.com/kuzminem/netology-sql/wiki/BASE-vs-ACID)
 4. [Теоремы CAP и PACELC](https://github.com/kuzminem/netology-sql/wiki/%D0%A2%D0%B5%D0%BE%D1%80%D0%B5%D0%BC%D1%8B-CAP-%D0%B8-PACELC)
 5. [Реляционная модель](https://github.com/kuzminem/netology-sql/wiki/%D0%A0%D0%B5%D0%BB%D1%8F%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D0%B0%D1%8F-%D0%BC%D0%BE%D0%B4%D0%B5%D0%BB%D1%8C)
+6. [Ограничения первичных и внешних ключей]()
