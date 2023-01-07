@@ -9,8 +9,6 @@ Data Definition Language (DDL) &mdash; это группа операторов 
 CREATE DATABASE temp;
 ```
 
-`ALTER` &mdash; используется для изменения объектов базы данных
-
 Создание таблицы:
 ```
 CREATE TABLE customer(
@@ -18,5 +16,16 @@ CREATE TABLE customer(
     last_name CHAR(50) UNIQUE,
     dob DATE);
 ```
+
+Создание представления:
+```
+CREATE VIEW underage AS
+    SELECT last_name
+    FROM customer
+    WHERE DATE_PART('MONTH', AGE(NOW(), dob)) >= 18;
+```
+
+`ALTER` &mdash; используется для изменения объектов базы данных
+
 
 `DROP` &mdash; используется для удаления объектов базы данных
