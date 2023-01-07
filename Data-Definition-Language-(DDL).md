@@ -36,6 +36,26 @@ CREATE UNIQUE INDEX dob_idx ON customer(dob);
 
 `ALTER` &mdash; используется для изменения объектов базы данных
 
+Изменить имя базы данных:
+```
+ALTER DATABASE old_name RENAME TO new_name;
+```
+
+Изменение имени таблицы:
+```
+ALTER TABLE customer RENAME TO persons;
+```
+
+Добавление столбца в таблицу:
+```
+ALTER TABLE persons ADD password CHAR(20) NOT NULL;
+```
+
+Изменение типа данных атрибута:
+```
+ALTER TABLE persons MODIFY last_name VARCHAR(100);
+```
+
 ### DROP
 
 `DROP` &mdash; используется для удаления объектов базы данных
