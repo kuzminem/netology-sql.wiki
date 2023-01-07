@@ -27,6 +27,12 @@ CREATE VIEW underage AS
     WHERE DATE_PART('MONTH', AGE(NOW(), dob)) >= 18;
 ```
 
+Создание индекса:
+```
+CREATE UNIQUE INDEX dob_idx ON
+customer(dob);
+```
+
 ### ALTER
 
 `ALTER` &mdash; используется для изменения объектов базы данных
