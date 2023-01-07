@@ -59,3 +59,23 @@ ALTER TABLE persons MODIFY last_name VARCHAR(100);
 ### DROP
 
 `DROP` &mdash; используется для удаления объектов базы данных
+
+Удалить базу данных:
+```
+DROP DATABASE postgres;
+```
+
+Удалить таблицу:
+```
+DROP TABLE product;
+```
+
+Удалить индекс:
+```
+DROP INDEX dob_idx ON product;
+```
+
+Удалить представление:
+```
+DROP VIEW some_view;
+```
