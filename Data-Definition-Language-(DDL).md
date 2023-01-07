@@ -29,8 +29,7 @@ CREATE VIEW underage AS
 
 Создание индекса:
 ```
-CREATE UNIQUE INDEX dob_idx ON
-customer(dob);
+CREATE UNIQUE INDEX dob_idx ON customer(dob);
 ```
 
 ### ALTER
