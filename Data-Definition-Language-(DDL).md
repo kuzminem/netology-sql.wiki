@@ -5,11 +5,18 @@ Data Definition Language (DDL) &mdash; это группа операторов 
 `CREATE` &mdash; используется для создания объектов базы данных
 
 Создание базы данных:
-
 ```
 CREATE DATABASE temp;
 ```
 
 `ALTER` &mdash; используется для изменения объектов базы данных
+
+Создание таблицы:
+```
+CREATE TABLE customer(
+    id SERIAL PRIMARY KEY,
+    last_name CHAR(50) UNIQUE,
+    dob DATE);
+```
 
 `DROP` &mdash; используется для удаления объектов базы данных
