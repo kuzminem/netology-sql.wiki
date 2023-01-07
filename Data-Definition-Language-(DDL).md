@@ -2,6 +2,8 @@ Data Definition Language (DDL) &mdash; это группа операторов 
 
 В эту группу входят следующие операторы:
 
+### CREATE
+
 `CREATE` &mdash; используется для создания объектов базы данных
 
 Создание базы данных:
@@ -25,7 +27,10 @@ CREATE VIEW underage AS
     WHERE DATE_PART('MONTH', AGE(NOW(), dob)) >= 18;
 ```
 
+### ALTER
+
 `ALTER` &mdash; используется для изменения объектов базы данных
 
+### DROP
 
 `DROP` &mdash; используется для удаления объектов базы данных
