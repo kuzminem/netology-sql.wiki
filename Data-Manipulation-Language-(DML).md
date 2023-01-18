@@ -2,10 +2,18 @@ Data Manipulation Language (DML) &mdash; это группа операторо�
 
 В эту группу входят самые распространённые операторы:
 
-SELECT &mdash; осуществляет выборку данных
+### SELECT
 
-INSERT &mdash; добавляет новые данные
+`SELECT` &mdash; осуществляет выборку данных
 
-UPDATE &mdash; изменяет существующие данные
+### INSERT
 
-DELETE &mdash; удаляет данные
+`INSERT` &mdash; добавляет новые данные
+
+### UPDATE
+
+`UPDATE` &mdash; изменяет существующие данные
+
+### DELETE
+
+`DELETE` &mdash; удаляет данные
