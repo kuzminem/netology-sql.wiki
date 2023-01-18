@@ -32,12 +32,12 @@ SELECT last_name, dob FROM persons WHERE id > 25;
 
 Вставить данные в таблицу:
 ```
-INSERT INTO persons VALUES (6, "Иванов", "1985-07-12");
+INSERT INTO persons VALUES (6, 'Иванов', '1985-07-12');
 ```
 
 Вставить данные в таблицу с указанием столбца:
 ```
-INSERT INTO persons (last_name) VALUES ("Петров");
+INSERT INTO persons (last_name) VALUES ('Петров');
 ```
 
 Вставить данные в таблицу из другой таблицы:
@@ -48,6 +48,18 @@ INSERT INTO persons (last_name) SELECT last_name FROM customers;
 ### UPDATE
 
 `UPDATE` &mdash; изменяет существующие данные
+
+Изменить значение в конкретной строке:
+```
+UPDATE persons SET last_name = 'Сергеевич' WHERE id = 1;
+```
+
+Изменить значения по всему атрибуту:
+```
+UPDATE persons SET last_name = `Сергеевич`;
+```
+
+Важно! Если не указывать конкретную строку через оператор `WHERE`, изменения произойдут во всех строках таблицы!
 
 ### DELETE
 
