@@ -30,6 +30,21 @@ SELECT last_name, dob FROM persons WHERE id > 25;
 
 `INSERT` &mdash; добавляет новые данные
 
+Вставить данные в таблицу:
+```
+INSERT INTO persons VALUES (6, "Иванов", "1985-07-12");
+```
+
+Вставить данные в таблицу с указанием столбца:
+```
+INSERT INTO persons (last_name) VALUES ("Петров");
+```
+
+Вставить данные в таблицу из другой таблицы:
+```
+INSERT INTO persons (last_name) SELECT last_name FROM customers;
+```
+
 ### UPDATE
 
 `UPDATE` &mdash; изменяет существующие данные
